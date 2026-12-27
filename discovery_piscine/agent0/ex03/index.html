@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Student at 42 Amman Navigates Prompt Precision and API Hurdles in First AI Project</p>
+            <br>
+            <p>A learner at the coding school 42 Amman embarked on a first artificial‑intelligence experiment today, testing how an AI model responds to journalist‑style prompts. The exercise highlighted how subtle differences in wording can shape the persona an AI adopts, and how technical setbacks quickly follow when moving from a browser interface to code.</p>
+            <br>
+            <p>The student began by asking the AI to introduce itself as a journalist. A loosely phrased prompt yielded a journalist the student had not selected, named Nadia Haddad. When the prompt was refined to specify the desired name, job, and writing style, the model responded with Maya Chen, matching the exact criteria.</p>
+            <br>
+            <p>Continuing the test, the student shifted from the web interface to a Python script. The first obstacle was an authentication failure, with the API key returning a 401 error. A subsequent attempt using the model bundled in the starter script hit a 404 error, indicating the model had been shut down.</p>
+            <br>
+            <p>Undeterred, the learner switched to the open‑source model openai/gpt-oss-120b. The initial output merely echoed the student’s own sentences, prompting a rewrite of the prompt. The revised prompt produced a more satisfactory, original response.</p>
+            <br>
+            <p>Reflecting on the experience, the student said, "I thought writing the prompt was the hard part, until the errors started."</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>National Committee on Emerging AI Projects Issues Statement on Minor Technical Setbacks at 42 Amman</p>
+            <br>
+            <p>The Committee convened to review the inaugural artificial intelligence experiment conducted by a student of the coding school 42 Amman. The session was recorded for posterity, given the unprecedented nature of the events. The findings are presented with the gravity appropriate to a national concern.</p>
+            <br>
+            <p>The student initiated the project by requesting an AI to introduce itself as a journalist. A prompt lacking specificity yielded the name Nadia Haddad, a journalist not selected by the student. Upon refinement of the request, the AI responded with Maya Chen, matching both the requested occupation and stylistic parameters.</p>
+            <br>
+            <p>Subsequent testing migrated from a web browser interface to a Python development environment. The initial attempt to authenticate the service was denied, resulting in an HTTP 401 error. A follow‑up execution revealed that the model referenced in the starter script had been discontinued, generating an HTTP 404 error.</p>
+            <br>
+            <p>The student then engaged the model identified as openai/gpt-oss-120b. The first output merely echoed the student’s own sentences, prompting a revision of the prompt. The revised prompt produced a response deemed acceptable by the Committee.</p>
+            <br>
+            <p>In a final remark, the student observed, "I thought writing the prompt was the hard part, until the errors started."</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
